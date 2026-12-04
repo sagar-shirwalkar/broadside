@@ -8,7 +8,7 @@
 [![Hono](https://img.shields.io/badge/hono-E36002?style=for-the-badge&logo=hono&logoColor=white)](https://hono.dev/)
 [![TimescaleDB](https://img.shields.io/badge/TimescaleDB-003B77?style=for-the-badge&logo=timescale&logoColor=white)](https://docs.timescale.com/)
 [![GitHub Actions Workflow Status](https://img.shields.io/github/actions/workflow/status/sagar-shirwalkar/broadside/ci.yml?style=for-the-badge&labelColor=black)](https://github.com/sagar-shirwalkar/broadside/actions)
-![OSSF-Scorecard Score](https://img.shields.io/ossf-scorecard/github.com/sagar-shirwalkar/broadside?style=for-the-badge&label=OPENSSF)
+[![OSSF-Scorecard Score](https://img.shields.io/ossf-scorecard/github.com/sagar-shirwalkar/broadside?style=for-the-badge&label=OPENSSF)](https://scorecard.dev/viewer/?uri=github.com/sagar-shirwalkar/broadside)
 [![GitHub License](https://img.shields.io/github/license/sagar-shirwalkar/broadside?style=for-the-badge&color=purple)](LICENSE)
 
 </div>
