@@ -4,17 +4,19 @@ on:
   workflow_dispatch:
     inputs:
       tag:
-        description: 'v0.2.1'
+        description: 'Image tag (e.g. v0.2.0, or latest)'
         required: true
         default: 'latest'
 
 permissions:
   contents: read
-  packages: write           # required to push to GHCR
 
 jobs:
   publish:
     runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      packages: write # required to push to GHCR
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
 
