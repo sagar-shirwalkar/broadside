@@ -216,8 +216,8 @@ importers:
         specifier: ^2.16.0
         version: 2.17.0(@bufbuild/protobuf@2.17.0)
       '@go-task/cli':
-        specifier: ^3.52.0
-        version: 3.54.0
+        specifier: ^3.55.0
+        version: 3.55.0
       '@types/node':
         specifier: ^24.19.2
         version: 24.19.2
@@ -524,8 +524,8 @@ packages:
     cpu: [x64]
     os: [win32]
 
-  '@go-task/cli@3.54.0':
-    resolution: {integrity: sha512-bnb6hoAQIscz4CbQ8Xl7sssUWTJLmSwi12SpDyyS9O58NDOlvjH/WA1pkb++7iuUy6uYqxOn5KVBIcWplMCADg==}
+  '@go-task/cli@3.55.0':
+    resolution: {integrity: sha512-bUGhA05XTTmDj5PqULRMRaczyxS1Pq86B/lrLSVCPg/StMjEZjNIumMo0tNdsOO0E5YuOHoUHYKdZi1WalTFhw==}
     hasBin: true
 
   '@hono/node-server@2.1.6':
@@ -1822,7 +1822,7 @@ snapshots:
   '@esbuild/win32-x64@0.28.2':
     optional: true
 
-  '@go-task/cli@3.54.0':
+  '@go-task/cli@3.55.0':
     dependencies:
       jszip: 3.10.2
       proxy-agent: 8.0.2
