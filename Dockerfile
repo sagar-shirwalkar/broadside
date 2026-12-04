@@ -1,4 +1,4 @@
-FROM node:22-alpine@sha256:1314fb30ec37592d5845e5a160d522c0e680972aa534549940b8d73bde88481a AS base
+FROM node:26-alpine@sha256:0b8e30cad39525bc7475b098af04fae90f37a981945a51bc129288087ec9129f AS base
 RUN corepack enable
 
 WORKDIR /app
@@ -21,7 +21,7 @@ RUN pnpm build
 RUN cd ui && pnpm build
 
 # Production
-FROM node:22-alpine@sha256:1314fb30ec37592d5845e5a160d522c0e680972aa534549940b8d73bde88481a
+FROM node:26-alpine@sha256:0b8e30cad39525bc7475b098af04fae90f37a981945a51bc129288087ec9129f
 RUN corepack enable
 WORKDIR /app
 
