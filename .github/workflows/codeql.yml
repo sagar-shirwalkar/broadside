@@ -24,8 +24,6 @@ on:
     - cron: "38 17 * * 3"
 
 permissions:
-  packages: read
-  actions: read
   contents: read
 
 jobs:
